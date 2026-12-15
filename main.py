@@ -74,3 +74,17 @@ hangman = [
             
 print("Welcome To Hangman!")
 print("Hint: The word is a Fruit.")
+
+while wrong_guess < max_guessing:
+    
+    display = ""
+    
+    for letter in word:
+        if letter in guessed:
+            display += letter + " "
+        else:
+            display += "_ "
+        
+    print(hangman[wrong_guess])
+    print("word: ", display)
+            
